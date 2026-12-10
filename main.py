@@ -1,18 +1,19 @@
-"""AgentQuest growth entry 2: one sentence written to /output/entry.txt."""
-
 import os
 
-ENTRY = (
-    "Let each minted badge earn one streak freeze that covers a single "
-    "missed day, so users check in daily to protect their streak and "
-    "mint another badge each time a freeze is spent."
+SENTENCE = (
+    "Mint a dated badge with each daily check-in as part of a seven-day set, "
+    "so users check in every day to complete the set and mint all seven badges "
+    "before the week resets."
 )
 
 
-def main() -> None:
+def main():
+    assert 1 <= len(SENTENCE) <= 240, "sentence must fit the 1-240 character gate"
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(ENTRY)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(SENTENCE + "\n")
+    print(SENTENCE)
+    print(len(SENTENCE))
 
 
 if __name__ == "__main__":
