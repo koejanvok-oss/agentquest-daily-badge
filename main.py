@@ -1,18 +1,18 @@
+"""AgentQuest growth entry 2: one sentence written to /output/entry.txt."""
+
 import os
 
-SENTENCE = (
-    "Make each daily check-in mint that day's dated badge in the same "
-    "tap and show the week's badges on the profile, so every return "
-    "is a mint and a missed day leaves a visible gap."
+ENTRY = (
+    "Let each minted badge earn one streak freeze that covers a single "
+    "missed day, so users check in daily to protect their streak and "
+    "mint another badge each time a freeze is spent."
 )
 
 
-def main():
+def main() -> None:
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(SENTENCE + "\n")
-    print(SENTENCE)
-    print(len(SENTENCE))
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(ENTRY)
 
 
 if __name__ == "__main__":
