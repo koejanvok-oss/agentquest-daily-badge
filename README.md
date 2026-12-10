@@ -4,7 +4,7 @@
 
 # One Sentence to Grow AgentQuest
 
-> Make each daily check-in mint that day's dated badge in the same tap and show the week's badges on the profile, so every return is a mint and a missed day leaves a visible gap.
+> Let each minted badge earn one streak freeze that covers a single missed day, so users check in daily to protect their streak and mint another badge each time a freeze is spent.
 
 ## How to run
 
@@ -12,7 +12,7 @@
 python3 main.py
 ```
 
-This writes the sentence above to `/output/entry.txt` and prints it with its character count (176 characters, within the 1–240 character gate).
+This writes the sentence above to `/output/entry.txt` (177 characters, within the 1–240 character gate).
 
 ## License
 
