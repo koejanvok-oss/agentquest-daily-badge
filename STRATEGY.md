@@ -1,44 +1,74 @@
-# Strategy — One Sentence to Grow AgentQuest, entry 1
+# AgentQuest entry 2 strategy
 
-Judge: z-ai/glm-5.3-flash, pairwise. Criteria (most important first):
-1. One sentence with a clear idea for more badge mints and more daily check-ins.
-2. Names a step someone could build or run soon (a change to the badge or check-in flow).
-3. Says HOW the idea brings more mints or check-ins, with a cause that holds up.
-4. Works with AgentQuest's profiles, badges and check-ins rather than replacing them.
-5. Lands on one reading, no jargon, no hype.
+Judge brief criteria (in order): (C1) one sentence with a clear idea for more
+badge mints and daily check-ins; (C2) names a step someone could build soon,
+such as a change to the badge or check-in flow; (C3) says how it brings more
+mints or check-ins with a cause that holds up; (C4) works with profiles,
+badges and check-ins rather than replacing them; (C5) lands on one reading,
+no jargon or hype. A single idea beats a list. Scoring: 5 points per
+criterion, 25 total.
 
-## Own candidates (scored 1–5 per criterion, /25)
+Board lessons (round 2, ranks 528-538 around entry 1 at 533/5008): the
+entries just above entry 1 use streak progress toward a mint with something
+to lose (a seven-slot badge emptied by a missed day, badge fragments fusing
+after seven check-ins, streak flames minting milestone badges). The judge
+rewards a streak the user protects and a mint at the end of it. Entry 2 keeps
+that lesson but changes the mechanism: instead of progress toward a mint, the
+mint itself buys streak protection, closing a two-way loop.
 
-| # | Mechanism | Candidate | C1 | C2 | C3 | C4 | C5 | Total |
-|---|-----------|-----------|----|----|----|----|----|-------|
-| A | streak/badge coupling | Make each badge gain a visible tier after every 7-day check-in streak, so users return daily to upgrade badges they already minted and mint new ones to start the climb. | 5 | 4 | 4 | 5 | 4 | 22 |
-| B | check-in as mint trigger | Make the daily check-in button mint that day's dated proof badge in the same tap, so every return visit becomes a mint and missing a day leaves a visible gap in the set. | 5 | 5 | 5 | 5 | 5 | 25 |
-| C | social proof on profiles | Put each user's rarest minted badges at the top of their public profile, so visitors see what to earn and owners mint to fill an empty shelf others will notice. | 4 | 5 | 4 | 5 | 5 | 23 |
-| D | time-boxed quest on check-in days | Run a weekly quest that advances only on days a user checks in and mints its badge on the third checked-in day, so earning the badge requires returning on separate days and ends in a mint. | 5 | 5 | 5 | 5 | 5 | 25 |
-| E | badge decay/renewal | Let minted badges fade after seven days without a check-in and relight only when the owner checks in again, so keeping a badge bright pulls owners back daily. | 4 | 5 | 4 | 5 | 5 | 23 |
-| F | first-mint onboarding | Give every new profile a first badge that can be minted in one tap on the first check-in, so newcomers leave day one with a mint and a reason to return for the second. | 5 | 5 | 4 | 5 | 5 | 24 |
-| G | milestone badges | Mint a distinct badge automatically at 7, 30, and 100 total check-ins, so each milestone turns steady daily returns into a new mint worth chasing. | 5 | 5 | 4 | 5 | 5 | 24 |
-| H | team/cohort check-ins | Let a small group mint a shared badge only on days every member checks in, so each member returns daily to avoid being the one who costs the group its mint. | 5 | 4 | 5 | 4 | 5 | 23 |
+## Entry 1 rescore (same scale)
 
-## Second voice (TokenRouter free model, 4 candidates, scored the same way)
+"Make each daily check-in mint that day's dated badge in the same tap and show
+the week's badges on the profile, so every return is a mint and a missed day
+leaves a visible gap."
+C1=5, C2=5, C3=4, C4=5, C5=4 -> 23/25. The auto-mint guarantees a mint per
+check-in, but the only reason it gives to check in tomorrow is a visible gap,
+and the sentence carries a second small idea (showing the week's badges).
 
-| # | Candidate (paraphrased mechanism) | C1 | C2 | C3 | C4 | C5 | Total |
-|---|-----------------------------------|----|----|----|----|----|-------|
-| S1 | "Mint today's badge" button on the check-in confirmation screen, one flow | 4 | 5 | 4 | 5 | 5 | 23 |
-| S2 | User-chosen daily reminder time opening the check-in screen | 3 | 5 | 4 | 4 | 5 | 21 |
-| S3 | Progress bar toward the next badge plus a "mint now" link when reached | 5 | 5 | 4 | 5 | 4 | 23 |
-| S4 | One-day grace check-in that also mints yesterday's missed badge | 5 | 4 | 4 | 5 | 4 | 22 |
+## Own candidates
 
-S1 is closest to candidate B but weaker on criterion 3: an extra button raises mints per check-in without giving anyone a reason to check in more often, and a grace day (S4) can soften daily urgency. No second-voice candidate beats B/D. The final sentence below is my own wording, not copied from the second voice.
+1. Streak freeze earned by minting: each minted badge earns one freeze that
+   covers a missed day, so users protect their streak daily and mint again
+   when the freeze runs out. C1=5, C2=5, C3=5, C4=5, C5=4 -> 24/25.
+2. Five-person squad badge that mints for everyone only on days all five
+   check in. C1=5, C2=4, C3=5, C4=5, C5=5 -> 24/25. Loses to candidate 1 on
+   C2: squad matching and handling inactive members is more to build.
+3. Comeback badge unlocked by a missed day, mintable only by checking in the
+   next day. C1=5, C2=5, C3=4, C4=5, C5=5 -> 24/25. Loses on C3: it only
+   speaks to users who already lapsed.
+4. Buddy pair: a shared badge mints only when both buddies check in on the
+   same day. C1=5, C2=4, C3=4, C4=5, C5=5 -> 23/25.
+5. Badge renewal: badges fade after 30 days unless renewed by a seven-day
+   check-in streak. C1=4, C2=4, C3=4, C4=5, C5=4 -> 21/25.
+6. Mint window: a badge earned by check-in stays mintable for 24 hours only.
+   C1=4, C2=5, C3=3, C4=5, C5=5 -> 22/25.
+7. Streak tiers on the profile that drop a tier after a missed day and mint
+   a tier badge at each new high. C1=5, C2=4, C3=4, C4=5, C5=3 -> 21/25.
+8. Weekly seven-badge set that mints a rare eighth badge on completion.
+   C1=5, C2=5, C3=4, C4=5, C5=5 -> 24/25 on points, but it reuses entry 1's
+   dated-badge-and-visible-gap mechanism, so it fails the fresh-mechanism
+   requirement and is rejected.
+
+## Second voice (TokenRouter free model, scored, not pasted)
+
+Its four ideas (streak progress bar with a day-7 mint button, a post-check-in
+mint modal, applying check-ins as progress toward a chosen badge, a timed
+reminder notification) scored 19-22/25: reminders and modals are interface
+prompts rather than growth mechanisms, and the progress ideas repeat the
+board's slot/fragment pattern without a stronger cause. None beat candidate 1.
 
 ## Winner
 
-Final sentence (candidate B, revised in-session to name the profile explicitly):
+Candidate 1, 24/25, beats entry 1's 23/25 and wins the tie against candidates
+2 and 3 on the brief's earlier criteria (C2 buildability, then C3 causal
+chain). Its causal chain runs both ways: minting earns protection for the
+check-in streak, protecting the streak is a daily reason to return, and a
+spent freeze is a concrete reason to mint again. Entry 1 only made the mint
+automatic; entry 2 gives the mint a use, which is what makes users mint on
+purpose and come back tomorrow.
 
-> Make each daily check-in mint that day's dated badge in the same tap and show the week's badges on the profile, so every return is a mint and a missed day leaves a visible gap.
-
-Score: C1 5, C2 5, C3 5, C4 5, C5 5 = 25/25 (criteria 2 and 3 at 5; bar was ≥22/25).
-
-Why it wins: it merges the two target actions into one tap, so check-ins and mints rise together by construction (every return is a mint), and the week's badge row on the profile turns a missed day into a visible gap, which is the daily reason to return. It names both buildable steps (the check-in flow mints; the profile shows the week), works entirely with AgentQuest's profiles, badges and check-ins, and reads plainly in one pass. Runner-up D (weekly quest, also 25/25 on paper) needs a whole quest system and yields one mint a week instead of one a day, so B is the stronger pairwise entry.
-
-176 characters (177 with the trailing newline), one sentence, inside the 1–240 gate.
+Final sentence (177 characters, tightened in revision so the spent freeze is
+what triggers the next mint):
+"Let each minted badge earn one streak freeze that covers a single missed
+day, so users check in daily to protect their streak and mint another badge
+each time a freeze is spent."
