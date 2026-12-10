@@ -2,9 +2,15 @@
 [![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/koejanvok-oss/agentquest-daily-badge/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/koejanvok-oss/agentquest-daily-badge/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-# One Sentence to Grow AgentQuest
+<!-- make.fun badges and bounty link go here (added before submit) -->
 
-> Let each minted badge earn one streak freeze that covers a single missed day, so users check in daily to protect their streak and mint another badge each time a freeze is spent.
+# One Sentence to Grow AgentQuest — entry 3
+
+Entry for the make.fun bounty "One Sentence to Grow AgentQuest"
+(`u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750`).
+
+## The sentence
+
 
 ## How to run
 
@@ -12,8 +18,10 @@
 python3 main.py
 ```
 
-This writes the sentence above to `/output/entry.txt` (177 characters, within the 1–240 character gate).
+This writes the sentence (plus a trailing newline) to `/output/entry.txt` and
+prints the sentence and its character count. Python standard library only, no
+network access.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see `LICENSE`.
